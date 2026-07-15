@@ -1,0 +1,29 @@
+{
+  "name": "static-webpage-template",
+  "version": "1.0.0",
+  "description": "A template design for a Static Webpage",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danieljamesbusby-create/Static-Webpage-Template.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/danieljamesbusby-create/Static-Webpage-Template/issues"
+  },
+  "homepage": "https://github.com/danieljamesbusby-create/Static-Webpage-Template#readme",
+  "devDependencies": {
+    "css-loader": "^7.1.4",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.7",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.108.4",
+    "webpack-cli": "^7.2.1",
+    "webpack-dev-server": "^6.0.0"
+  }
+}
