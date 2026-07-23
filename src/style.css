@@ -1,0 +1,83 @@
+
+@font-face {
+    font-family: Ogg;
+    src: url(./fonts/Ogg\ Ogg\ Regular/);
+}
+
+:root {
+    --background-beige:#fff5d7;
+    --buttons-highlight: #ff5e6c;
+    --hover-link: rgb(45, 109, 212);
+    --text-dark: #301934;
+    --light-text: #8076a3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+
+}
+
+a {
+    text-decoration: none;
+    color: var(--dark-text);
+    cursor: pointer;
+
+    font-family: Ogg;
+    font-size: 2rem;
+    transition: all 0.5s;
+
+}
+
+a:hover {
+    color: var(--light-text);
+    transition: all 0.5s;
+}
+
+
+body {
+ display: grid;
+ grid-template-columns: max-content 1fr;
+ grid-template-rows: max-content 100vh;
+ background-color: var(--background-beige);
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+    background-color: var(--buttons-highlight);
+
+}
+
+#logo-container {
+    height: 52px;
+    width: 52px;
+}
+
+#logo-image {
+    filter: brightness(0) saturate(100%) invert(12%) sepia(17%) saturate(1932%) hue-rotate(245deg) brightness(91%) contrast(96%);
+}
+#task-bar {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    padding: 20px;
+}
+
+#page-title, #title-logo-divider {
+font-family: "Ogg";
+font-size: 1.8rem;
+font-weight: 800;
+color: var(--text-dark);
+
+}
+
+
+#content {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
